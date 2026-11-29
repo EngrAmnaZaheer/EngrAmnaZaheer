@@ -1,16 +1,17 @@
-## Hi there 👋
+# Engr. Amna Zaheer
 
-<!--
-**EngrAmnaZaheer/EngrAmnaZaheer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Electrical Engineer | Electronic Warfare | RF & Microwave Engineering | DSP**
 
-Here are some ideas to get you started:
+I'm Amna Zaheer, an Electrical Engineering graduate from Abasyn University Islamabad, specializing in RF and Microwave. My primary technical interests include Electronic Warfare (EW), RF and Antenna systems, signal processing, embedded systems, and UAV technologies. I also have an interest in programming, technical writing, and engineering documentation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+This profile showcases my engineering projects, antenna design calculations, electromagnetic simulations, hardware implementations, and practical RF experimentation. It also reflects my exploration of Electronic Warfare techniques, programming applications, and modern RF technologies.
+
+## Technical Interests
+
+- Electronic Warfare (EW) Systems and Techniques
+- RF and Microwave Engineering
+- Antenna Design and Waveguide Engineering
+- Digital Signal Processing (DSP)
+- UAV Technologies and Systems
+- Embedded Systems and Wireless Communications
+- Programming and Technical Documentation
