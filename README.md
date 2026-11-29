@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/RF%20%26%20Microwave-Engineering-315C81?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Digital%20Signal-Processing-426B8A?style=for-the-badge" />
   <img src="https://img.shields.io/badge/UAV-Technology-527C91?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Documentation%20%26%20ATP-Engineering-315C81?style=flat-square" />
+  <img src="https://img.shields.io/badge/Documentation%20%26%20ATP-Engineering-315C81?style=for-the-badge" />
 </p>
 
 ---
