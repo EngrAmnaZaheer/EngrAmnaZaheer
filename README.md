@@ -1,6 +1,5 @@
 # 👩‍💻 Engr. Amna Zaheer
-
-### Electrical Engineer | Electronic Warfare | RF & Microwave Engineering | DSP | Hardware Designer | Documentation Controller
+### Electrical Engineer | Electronic Warfare | RF & Microwave Engineering | DSP | Hardware Design | Technical Documentation & ATP
 
 <p align="center">
   <img src="https://img.shields.io/badge/Electronic%20Warfare-Engineering-243B64?style=for-the-badge" />
