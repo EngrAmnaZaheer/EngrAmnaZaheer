@@ -1,6 +1,6 @@
 # 👩‍💻 Engr. Amna Zaheer
 
-### Electrical Engineer | Electronic Warfare | RF & Microwave Engineering | DSP
+### Electrical Engineer | Electronic Warfare | RF & Microwave Engineering | DSP | Hardware Designer | Documentation Controller
 
 <p align="center">
   <img src="https://img.shields.io/badge/Electronic%20Warfare-Engineering-243B64?style=for-the-badge" />
@@ -46,6 +46,7 @@ I use this profile to document my engineering journey, showcase practical projec
   <img src="https://img.shields.io/badge/DSP-365F85?style=flat-square" />
   <img src="https://img.shields.io/badge/UAV%20Systems-496D80?style=flat-square" />
   <img src="https://img.shields.io/badge/Embedded%20Systems-536B78?style=flat-square" />
+  <img src="https://img.shields.io/badge/Documentation/ATP%20Writing-536B78?style=flat-square" />
 </p>
 
 ---
